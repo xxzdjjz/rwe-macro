@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_charlson_cci",
+  "source_file": "CCI macro.sas",
+  "source_blob_sha": "e419b158e9254677710bfcb0e532e7ad22cd4553",
+  "source_commit": "400d9106a3e4ddb4465037bb94dafff70d8e8351",
+  "notes": "The %Charlson macro body copied verbatim (the leading 'option mprint;' debug statement, not part of the macro's tested logic, was dropped). Caller mirrors the repo's own documented 'Truven' example call (Array_DX=dx1-dx5 pdx, ID=enrolid, SHA=0, ICD_ver=dxver) against 8 mock claims rows with realistic ICD-9/ICD-10 diagnosis codes spanning several Charlson comorbidity groups (MI, CHF, cancer, renal, metastatic carcinoma) to exercise the scoring logic end to end."
+}

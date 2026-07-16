@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_p_cate",
+  "source_file": "p-values.sas",
+  "source_blob_sha": "a2dd5ecc334fd9881abbf595fef8ef9624a2ab98",
+  "source_commit": "400d9106a3e4ddb4465037bb94dafff70d8e8351",
+  "notes": "%p_cate macro copied verbatim: PROC FREQ crosstab with the expected-cell-count check (via outexpect) that automatically routes to Fisher's Exact when any cell has expected count <5, else Chi-Square -- exactly per the macro's documented logic. Caller mirrors the repo's own documented example call shape (cate_varlist=gender, class=group) against 20 mock patient rows sized so ~50% of cells are sparse, exercising the Fisher Exact branch and correctly extracting XP2_FISH."
+}

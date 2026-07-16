@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_p_kw",
+  "source_file": "p-values.sas",
+  "source_blob_sha": "a2dd5ecc334fd9881abbf595fef8ef9624a2ab98",
+  "source_commit": "400d9106a3e4ddb4465037bb94dafff70d8e8351",
+  "notes": "%p_kw macro copied verbatim: PROC NPAR1WAY Kruskal-Wallis test captured via ODS OUTPUT KruskalWallisTest, wrapped in ods exclude all/none to suppress the printed procedure output and keep only the p-value table. Caller mirrors the repo's own documented example call (cont_varlist=age cci avg_mmse, class=group) against 9 mock 3-group patient rows."
+}

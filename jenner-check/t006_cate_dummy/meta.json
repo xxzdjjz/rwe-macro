@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_cate_dummy",
+  "source_file": "p-values.sas",
+  "source_blob_sha": "a2dd5ecc334fd9881abbf595fef8ef9624a2ab98",
+  "source_commit": "400d9106a3e4ddb4465037bb94dafff70d8e8351",
+  "notes": "%cate_dummy macro copied verbatim: one-hot-encodes a >2-level categorical variable into N binary dummy columns while leaving <=2-level variables untouched, building the output varlist macro variable the repo's other categorical macros expect. Caller mirrors the repo's own documented example call and input shape (a 4-level race_dm plus a 2-level gender), and reproduces exactly the repo's own documented expected new_dummy_vars output (race_dm_1 race_dm_2 race_dm_3 race_dm_4 gender)."
+}

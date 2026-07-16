@@ -1,0 +1,55 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA final
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote final (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NGROUP = 2
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable NVALUE = 2
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset Exp_gender has 4 observations and 5 variables.
+NOTE: ODS plot written: freq_mosaic_gender_group.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable NEXP = 2
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable EXP_NCHK = 4
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS OUTPUT: FISHERSEXACT -> fisher_gender
+NOTE: ODS plot written: freq_mosaic_gender_group.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA p_gender
+
+
+NOTE: Read 1 rows from fisher_gender.
+NOTE: Wrote p_gender (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA chisq_all
+
+
+NOTE: Read 1 rows from p_gender.
+NOTE: Wrote chisq_all (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=chisq_all
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
