@@ -1,0 +1,81 @@
+               The TTEST Procedure                
+                  Variable:  age                  
+
+group              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+3                  5   73.0000    6.5192    2.9155
+4                  5   73.0000    8.2158    3.6742
+Diff (1-2)              0.0000                    
+
+group       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+3                 64.9053   73.0000        81.0947            3.9059    6.5192           18.7333
+4                 62.7987   73.0000        83.2013            4.9224    8.2158           23.6087
+Diff (1-2)       -10.8161    0.0000        10.8161            5.0093    7.4162           14.2077
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             8      0.00    1.0000
+Satterthwaite  Unequal         7.6      0.00    1.0000
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.59    0.6650
+               The TTEST Procedure                
+                  Variable:  cci                  
+
+group              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+3                  5    2.0000    1.5811    0.7071
+4                  5    2.2000    1.9235    0.8602
+Diff (1-2)             -0.2000                    
+
+group       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+3                  0.0368    2.0000         3.9632            0.9473    1.5811            4.5435
+4                 -0.1884    2.2000         4.5884            1.1525    1.9235            5.5274
+Diff (1-2)        -2.7679   -0.2000         2.3679            1.1893    1.7607            3.3731
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             8     -0.18    0.8619
+Satterthwaite  Unequal         7.7     -0.18    0.8621
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.48    0.7133
+               The TTEST Procedure                
+               Variable:  avg_mmse                
+
+group              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+3                  5   26.0000    2.9155    1.3038
+4                  5   25.0000    4.1833    1.8708
+Diff (1-2)              1.0000                    
+
+group       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+3                 22.3800   26.0000        29.6200            1.7468    2.9155            8.3778
+4                 19.8057   25.0000        30.1943            2.5064    4.1833           12.0209
+Diff (1-2)        -4.2585    1.0000         6.2585            2.4354    3.6056            6.9074
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             8      0.44    0.6726
+Satterthwaite  Unequal         7.1      0.44    0.6740
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.06    0.5015
+
+
+  Obs  Variable  Method  Variances  DF  tValue  Probt        ProbF
+-----  --------  ------  ---------  --  ------  -----  -----------
+    1  age       Pooled  Equal       8       0      1  0.664960556
+

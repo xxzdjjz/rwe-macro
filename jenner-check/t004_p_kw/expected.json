@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-16T04:45:00Z",
+  "_captured_run_id": "r_cbda874ac51b4cdc83610c1f63917474",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote final (9 rows, 5 columns).",
+    "NOTE: ODS OUTPUT: KruskalWallisTest written to 'p_kw'.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

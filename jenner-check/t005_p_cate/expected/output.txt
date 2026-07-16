@@ -1,0 +1,71 @@
+                                                   The FREQ Procedure
+
+Table of gender by group
+
+gender |         1 |         2 |      Total
+-------+-----------+-----------+-----------
+0      |         4 |         7 |         11
+       |     20.00 |     35.00 |      55.00
+       |      5.50 |      5.50 |           
+       |     36.36 |     63.64 |     100.00
+       |     40.00 |     70.00 |      55.00
+-------+-----------+-----------+-----------
+1      |         6 |         3 |          9
+       |     30.00 |     15.00 |      45.00
+       |      4.50 |      4.50 |           
+       |     66.67 |     33.33 |     100.00
+       |     60.00 |     30.00 |      45.00
+-------+-----------+-----------+-----------
+Total  |        10 |        10 |         20
+
+Statistics for Table of gender by group
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 1.8182       0.1775
+Likelihood Ratio Chi-Square               1 1.8480       0.1740
+Fisher's Exact Test                                      0.3698
+
+Phi Coefficient                      0.3015
+Contingency Coefficient              0.2887
+Cramer's V                           0.3015
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   The FREQ Procedure
+
+Table of gender by group
+
+gender |         1 |         2 |      Total
+-------+-----------+-----------+-----------
+0      |         4 |         7 |         11
+       |     20.00 |     35.00 |      55.00
+       |     36.36 |     63.64 |     100.00
+       |     40.00 |     70.00 |      55.00
+-------+-----------+-----------+-----------
+1      |         6 |         3 |          9
+       |     30.00 |     15.00 |      45.00
+       |     66.67 |     33.33 |     100.00
+       |     60.00 |     30.00 |      45.00
+-------+-----------+-----------+-----------
+Total  |        10 |        10 |         20
+
+Statistics for Table of gender by group
+
+Statistic                                    DF      Value         Prob
+----------------------------------------------------------------------
+Chi-Square                                    1     1.8182       0.1775
+Likelihood Ratio Chi-Square                   1     1.8480       0.1740
+Continuity Adj. Chi-Square                    1     0.8081       0.3687
+Fisher's Exact Test                                              0.3698
+
+Phi Coefficient                      0.3015
+Contingency Coefficient              0.2887
+Cramer's V                           0.3015
+
+Sample Size = 20
+
+  Obs  variable  Statistic  cValue1  flag
+-----  --------  ---------  -------  ----
+    1            XP2_FISH    0.3698
+
